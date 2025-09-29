@@ -1,9 +1,9 @@
 <?php
 function invertirArray($arr) {
-    return array_reverse($arr); // función de PHP que invierte un array
+    return array_reverse($arr);  
 }
 
-// Si el usuario pasa números, los usamos; sino usamos un ejemplo
+
 $entrada = isset($_GET['nums']) ? explode(",", $_GET['nums']) : [1,2,3,4,5];
 $resultado = invertirArray($entrada);
 ?>
